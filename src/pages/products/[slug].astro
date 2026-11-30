@@ -181,6 +181,17 @@ const ogImage = product.screenshots?.[0] ?? product.icon;
           <p class="label">Privacy</p>
           <h2>Data handling</h2>
           <p class="band__text">{product.privacyNotes}</p>
+          <p class="band__legal">
+            <a href={`/privacy/${product.slug}`}>Privacy policy</a>
+            {
+              product.slug === "ratedesk" && (
+                <>
+                  {" · "}
+                  <a href={`/terms/${product.slug}`}>Terms of use</a>
+                </>
+              )
+            }
+          </p>
         </div>
       </section>
     )
@@ -292,6 +303,18 @@ const ogImage = product.screenshots?.[0] ?? product.icon;
     max-width: 36rem;
     font-size: var(--text-lg);
     color: var(--color-text-muted);
+  }
+
+  .band__legal {
+    margin-top: var(--space-4);
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+  }
+
+  .band__legal a {
+    color: var(--color-lime);
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
   }
 
   .steps {

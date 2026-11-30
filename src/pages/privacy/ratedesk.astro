@@ -1,0 +1,197 @@
+---
+import Section from "../../components/Section.astro";
+import { mailto, site } from "../../data/site";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+const lastUpdated = "24 November 2026";
+---
+
+<BaseLayout
+  title="RateDesk Privacy Policy"
+  description="Privacy policy for RateDesk (fuel & gold rates) by Visify Apps."
+  canonicalPath="/privacy/ratedesk"
+>
+  <Section narrow>
+    <p class="label">Legal · RateDesk</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      Updated {lastUpdated} · Package <code>com.visify.ratedesk</code>
+    </p>
+
+    <div class="prose">
+      <p>
+        This Privacy Policy explains how <strong>RateDesk</strong> (fuel &amp;
+        gold rates for your city), published by {site.shortName}, handles
+        information. RateDesk is designed to work <strong>without an account</strong>.
+        Day-to-day preferences and calculator inputs stay on your device.
+      </p>
+
+      <h2>1. Information we process</h2>
+      <h3>1.1 On your device (local)</h3>
+      <ul>
+        <li>
+          City preference, recent cities, and what rates you choose to track
+        </li>
+        <li>
+          Tank / commute / jewellery calculator inputs and display preferences
+        </li>
+        <li>Alert thresholds and notification opt-ins (including morning note)</li>
+        <li>Cached last-known fuel and metal rates (SQLite / Drift)</li>
+        <li>Home-widget configuration (which products appear on Spot / List / Report / Drive)</li>
+      </ul>
+      <p>
+        {site.shortName} cannot read this local data from your phone. Uninstalling
+        the App removes it.
+      </p>
+
+      <h3>1.2 Approximate location (optional)</h3>
+      <p>
+        If you tap “Detect roughly by GPS once” during city setup, the App uses
+        approximate location only to suggest a nearby city. We do not continuously
+        track you, and we do not upload a live location trail.
+      </p>
+
+      <h3>1.3 Online rates (Firestore)</h3>
+      <p>
+        The App reads published rate snapshots from Google Cloud Firestore
+        (project operated by {site.shortName}). Phones only <strong>read</strong>
+        public desk documents. They do not call third-party rate APIs directly
+        and do not send your city list to those APIs.
+      </p>
+
+      <h3>1.4 Advertising (Android)</h3>
+      <p>
+        The App shows ads through <strong>Google AdMob</strong>. Google and its
+        partners may collect device and advertising identifiers, IP address,
+        approximate location derived from IP, interaction data, and diagnostic
+        information to serve and measure ads, including personalized ads where
+        allowed.
+      </p>
+      <p>
+        See Google’s
+        <a
+          href="https://policies.google.com/privacy"
+          rel="noopener noreferrer"
+          target="_blank">Privacy Policy</a
+        >
+        and
+        <a
+          href="https://support.google.com/admob/answer/6128543"
+          rel="noopener noreferrer"
+          target="_blank">AdMob &amp; privacy</a
+        >.
+      </p>
+      <p>
+        RateDesk may offer a rewarded ad to pause banners / interstitials locally
+        for a quiet period. That choice stays on your device.
+      </p>
+
+      <h3>1.5 Diagnostics</h3>
+      <p>
+        Standard platform services (for example Google Play services / Firebase)
+        may collect crash or technical diagnostics as configured by those SDKs.
+        We do not sell your personal information.
+      </p>
+
+      <h2>2. How we use information</h2>
+      <ul>
+        <li>Show city fuel and metal rates and home-screen widgets</li>
+        <li>Run tank / jewellery estimates on your device</li>
+        <li>Fire threshold or optional morning notifications you enable</li>
+        <li>Show ads and keep the App free</li>
+        <li>Improve reliability and security</li>
+      </ul>
+
+      <h2>3. Sharing</h2>
+      <ul>
+        <li>
+          <strong>Google Firebase / Firestore</strong> — read-only rate snapshots
+        </li>
+        <li>
+          <strong>Google AdMob / advertising partners</strong> — ads and
+          measurement
+        </li>
+        <li>We do not sell personal data to data brokers</li>
+      </ul>
+
+      <h2>4. Retention</h2>
+      <ul>
+        <li>
+          Local preferences and cache remain until you clear app data or uninstall
+        </li>
+        <li>Ad-related data is retained per Google’s policies</li>
+      </ul>
+
+      <h2>5. Your choices</h2>
+      <ul>
+        <li>Use the App without an account</li>
+        <li>Skip GPS city detection</li>
+        <li>Turn alerts / morning note off in Settings</li>
+        <li>
+          Adjust device ad / privacy settings, or use quieter ads when offered
+        </li>
+        <li>
+          Email us:
+          <a href={mailto("RateDesk privacy")}>{site.email}</a>
+        </li>
+      </ul>
+
+      <h2>6. Children</h2>
+      <p>
+        RateDesk is not directed at children under 13 (or the minimum age
+        required in your country). We do not knowingly collect personal
+        information from children.
+      </p>
+
+      <h2>7. No advice</h2>
+      <p>
+        Rates, calculators, and estimates are informational only — not financial,
+        investment, or jewellery advice.
+      </p>
+
+      <h2>8. International processing</h2>
+      <p>
+        If you use Firebase or AdMob, data may be processed on servers outside
+        your country, including by Google, subject to their safeguards and
+        applicable law.
+      </p>
+
+      <h2>9. Changes</h2>
+      <p>
+        We may update this policy. The “Updated” date at the top will change when
+        we do. Continued use of the App after an update means you accept the
+        revised policy.
+      </p>
+
+      <h2>10. Contact</h2>
+      <p>
+        {site.shortName}<br />
+        Email: <a href={mailto("RateDesk privacy")}>{site.email}</a><br />
+        App: RateDesk — Fuel &amp; Gold Rates (<code>com.visify.ratedesk</code>)
+      </p>
+
+      <p>
+        <a href="/privacy">← Company privacy</a>
+        ·
+        <a href="/products/ratedesk">RateDesk product</a>
+      </p>
+    </div>
+  </Section>
+</BaseLayout>
+
+<style>
+  .meta {
+    margin-top: var(--space-4);
+    margin-bottom: var(--space-8);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+
+  code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+  }
+</style>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="RateDesk">
+  <rect width="512" height="512" rx="112" fill="#0F4C3A"/>
+  <path fill="#FFFFFFF8" d="M168 128h96c52 0 84 28 84 72 0 36-20 60-52 70l64 90h-52l-58-82h-34v82h-48V128zm48 108h44c24 0 38-12 38-32s-14-32-38-32h-44v64z"/>
+  <path fill="#1A6B52" d="M148 300c0-36 28-58 52-58 18 0 30 8 38 20 10-28 36-48 68-48 44 0 76 34 76 78 0 54-40 98-92 98-28 0-48-10-62-26-12 18-32 30-56 30-48 0-80-38-80-78 0-6 1-12 2-16z"/>
+  <path fill="#F0B429" d="M286 262c28 0 50 24 50 56s-22 56-50 56-50-24-50-56 22-56 50-56z"/>
+  <path fill="none" stroke="#A8E0C8" stroke-width="6" stroke-linecap="round" d="M176 292c8 10 14 22 14 36M168 308c10 8 16 18 16 30"/>
+  <path fill="none" stroke="#FFE9A8" stroke-width="5" stroke-linecap="round" d="M268 248c18-6 34 2 40 14"/>
+</svg>

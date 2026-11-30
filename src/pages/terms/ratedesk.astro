@@ -1,0 +1,114 @@
+---
+import Section from "../../components/Section.astro";
+import { mailto, site } from "../../data/site";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+const lastUpdated = "24 November 2026";
+---
+
+<BaseLayout
+  title="RateDesk Terms of Use"
+  description="Terms of use for RateDesk (fuel & gold rates) by Visify Apps."
+  canonicalPath="/terms/ratedesk"
+>
+  <Section narrow>
+    <p class="label">Legal · RateDesk</p>
+    <h1>Terms of Use</h1>
+    <p class="meta">
+      Updated {lastUpdated} · Package <code>com.visify.ratedesk</code>
+    </p>
+
+    <div class="prose">
+      <p>
+        These terms govern your use of <strong>RateDesk</strong> (the “App”),
+        published by {site.shortName}. By installing or using the App, you agree
+        to these terms and to the
+        <a href="/privacy/ratedesk">RateDesk Privacy Policy</a>.
+      </p>
+
+      <h2>1. The App</h2>
+      <p>
+        RateDesk shows city fuel and metal rate snapshots, home-screen widgets,
+        and on-device calculators (tank / jewellery estimates). Features may
+        change as we improve the product.
+      </p>
+
+      <h2>2. No advice</h2>
+      <p>
+        Rates, deltas, narratives, widgets, and calculators are
+        <strong>informational only</strong>. They are not financial, investment,
+        jewellery, tax, or other professional advice. Always verify important
+        decisions with a qualified professional or primary source.
+      </p>
+
+      <h2>3. Accuracy and availability</h2>
+      <p>
+        We aim for timely desk data, but rates can be delayed, incomplete, or
+        unavailable. Networks, third-party sources, and platform services can
+        fail. The App is provided “as is” without warranties to the fullest
+        extent permitted by law.
+      </p>
+
+      <h2>4. Your responsibilities</h2>
+      <ul>
+        <li>Use the App lawfully and for personal, non-abusive purposes</li>
+        <li>Do not reverse-engineer or misuse our infrastructure or APIs</li>
+        <li>Do not rely solely on the App for financial decisions</li>
+      </ul>
+
+      <h2>5. Ads</h2>
+      <p>
+        The free App may show ads (including Google AdMob). Optional quieter
+        periods may be offered after a rewarded ad; that preference stays on
+        your device.
+      </p>
+
+      <h2>6. Intellectual property</h2>
+      <p>
+        The App name, branding, and software belong to {site.shortName} or
+        licensors. You get a personal, non-exclusive licence to use the App as
+        distributed through Google Play (or other channels we authorise).
+      </p>
+
+      <h2>7. Liability</h2>
+      <p>
+        To the fullest extent permitted by law, {site.shortName} is not liable
+        for indirect, incidental, or consequential damages arising from use of
+        the App, including decisions based on rates or estimates.
+      </p>
+
+      <h2>8. Changes</h2>
+      <p>
+        We may update these terms. The “Updated” date will change when we do.
+        Continued use after an update means you accept the revised terms.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        {site.shortName}<br />
+        Email: <a href={mailto("RateDesk terms")}>{site.email}</a><br />
+        Related:
+        <a href="/privacy/ratedesk">Privacy</a> ·
+        <a href="/products/ratedesk">Product</a> ·
+        <a href="/terms">Company website terms</a>
+      </p>
+    </div>
+  </Section>
+</BaseLayout>
+
+<style>
+  .meta {
+    margin-top: var(--space-4);
+    margin-bottom: var(--space-8);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+
+  code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+  }
+</style>

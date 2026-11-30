@@ -3,7 +3,7 @@ import Section from "../components/Section.astro";
 import { mailto, site } from "../data/site";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
-const lastUpdated = "10 October 2026";
+const lastUpdated = "24 November 2026";
 ---
 
 <BaseLayout
@@ -19,6 +19,7 @@ const lastUpdated = "10 October 2026";
     <div class="prose">
       <p>
         These terms apply when you use the {site.shortName} company website.
+        Product apps may have their own terms when listed.
       </p>
 
       <h2>The site</h2>
@@ -57,6 +58,14 @@ const lastUpdated = "10 October 2026";
         To the fullest extent permitted by law, {site.shortName} is not liable
         for indirect or consequential damages from using this site.
       </p>
+
+      <h2>Product-specific terms</h2>
+      <ul>
+        <li>
+          <a href="/terms/ratedesk">RateDesk (Fuel &amp; Gold Rates)</a> —
+          Android app terms
+        </li>
+      </ul>
 
       <h2>Contact</h2>
       <p>
