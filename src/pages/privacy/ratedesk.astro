@@ -3,7 +3,7 @@ import Section from "../../components/Section.astro";
 import { mailto, site } from "../../data/site";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 
-const lastUpdated = "24 November 2026";
+const lastUpdated = "9 December 2026";
 ---
 
 <BaseLayout
@@ -55,11 +55,23 @@ const lastUpdated = "24 November 2026";
       <p>
         The App reads published rate snapshots from Google Cloud Firestore
         (project operated by {site.shortName}). Phones only <strong>read</strong>
-        public desk documents. They do not call third-party rate APIs directly
-        and do not send your city list to those APIs.
+        public desk documents and a public app-config document used for required
+        update gates. They do not call third-party rate APIs directly and do not
+        send your city list to those APIs.
       </p>
 
-      <h3>1.4 Advertising (Android)</h3>
+      <h3>1.4 Analytics &amp; crash reporting</h3>
+      <p>
+        <strong>Firebase Analytics</strong> records anonymized app opens, screen
+        views, and product events (for example onboarding complete or calculators
+        used) so we can improve RateDesk. No account is created.
+      </p>
+      <p>
+        <strong>Firebase Crashlytics</strong> may collect crash stack traces and
+        device / app version metadata to fix stability issues.
+      </p>
+
+      <h3>1.5 Advertising (Android)</h3>
       <p>
         The App shows ads through <strong>Google AdMob</strong>. Google and its
         partners may collect device and advertising identifiers, IP address,
@@ -86,11 +98,11 @@ const lastUpdated = "24 November 2026";
         for a quiet period. That choice stays on your device.
       </p>
 
-      <h3>1.5 Diagnostics</h3>
+      <h3>1.6 Other diagnostics</h3>
       <p>
-        Standard platform services (for example Google Play services / Firebase)
-        may collect crash or technical diagnostics as configured by those SDKs.
-        We do not sell your personal information.
+        Standard platform services (for example Google Play services) may collect
+        additional technical diagnostics as configured by those SDKs. We do not
+        sell your personal information.
       </p>
 
       <h2>2. How we use information</h2>
@@ -99,13 +111,19 @@ const lastUpdated = "24 November 2026";
         <li>Run tank / jewellery estimates on your device</li>
         <li>Fire threshold or optional morning notifications you enable</li>
         <li>Show ads and keep the App free</li>
-        <li>Improve reliability and security</li>
+        <li>Understand usage and improve reliability (Analytics / Crashlytics)</li>
+        <li>Prompt required app updates when a critical release ships</li>
       </ul>
 
       <h2>3. Sharing</h2>
       <ul>
         <li>
           <strong>Google Firebase / Firestore</strong> — read-only rate snapshots
+          and public app config
+        </li>
+        <li>
+          <strong>Google Firebase Analytics / Crashlytics</strong> — usage and
+          crash diagnostics
         </li>
         <li>
           <strong>Google AdMob / advertising partners</strong> — ads and
